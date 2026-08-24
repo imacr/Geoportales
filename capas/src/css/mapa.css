@@ -1,0 +1,91 @@
+body {
+   background-color: #f8f9fa;
+}
+
+/* Contenedor principal del mapa (solo una definición) */
+#map {
+   height: 600px; /* Cambia a 700px si prefieres la altura anterior */
+   width: 100%;
+   border-radius: 12px;
+   box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+   border: 2px solid #333;
+   z-index: 1; 
+   /* Importante: Leaflet necesita position relative para que el selector se posicione bien */
+   position: relative; 
+}
+
+/* Barra lateral */
+.card {
+   height: 200px;
+   overflow-y: auto;
+}
+
+/* Hacer el mapa base un poco más oscuro para contraste */
+.leaflet-tile-pane {
+    filter: brightness(0.8) saturate(0.7);
+}
+
+/* Estilo de las etiquetas de los IDs (consolidado) */
+.mi-etiqueta {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #000;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    color: #000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    padding: 2px 5px;
+}
+
+/* Botones de zoom redondos y modernos */
+.leaflet-control-zoom a {
+    background-color: #fff;
+    color: #333;
+    border-bottom: 1px solid #ccc;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50% !important;
+    margin-bottom: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Estilo de las ventanas emergentes (Popups) */
+.leaflet-popup-content-wrapper {
+    background: #ffffff;
+    color: #333;
+    border-radius: 8px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.4);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid #ddd;
+}
+
+.leaflet-popup-content {
+    margin: 12px 14px;
+    font-size: 14px;
+}
+
+/* ==========================================
+   SELECTOR DE FONDO DENTRO DEL MAPA 
+   (Consolidado y con prioridad máxima)
+   ========================================== *//* Contenedor del selector (Control nativo de Leaflet) */
+#base-map-container {
+    background: #ffffff;
+    padding: 5px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    border: 1px solid #ddd;
+}
+
+/* Estilo del select */
+#base-map-select {
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    outline: none;
+    min-width: 170px;
+    /* Asegura que se pueda hacer clic */
+    pointer-events: auto; 
+}
